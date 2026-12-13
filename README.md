@@ -1,15 +1,10 @@
 <p align="center">
-  IT & Networking student in Bratislava &nbsp;·&nbsp;
-  <img src="https://img.shields.io/badge/Arch-btw-1793D1?style=flat&logo=arch-linux&logoColor=white" alt="Arch Linux" />
+  IT & Networking student in Bratislava
 </p>
-
----
 
 ### About me
 
 I study Information and Network Technologies at SPŠE Karola Adlera in Bratislava. I code because I enjoy it, projects here range from things I built for school to things that I just felt like doing. I use Arch Linux and Neovim (btw). I MIT-license everything I can.
-
----
 
 ### 🛠️ Projects
 
@@ -20,8 +15,7 @@ I study Information and Network Technologies at SPŠE Karola Adlera in Bratislav
 | 📱 **[Slate](https://github.com/braniik/slate)** | A minimal Android launcher you can get on [F-Droid](https://f-droid.org/en/packages/com.braniik.slate/) | Kotlin · Compose |
 | 📁 **[tfm](https://github.com/braniik/tfm)** | "Terminal File Manager", a TUI keyboard-first manager theoretically faster than GUI or CLI, also an excuse to actually learn C++ on a real project | C++ |
 | ☕ **[Stack Trace](https://github.com/braniik/stack-trace)** | A minimalistic Java game for the Together Java event called Duke's 8-bit Challenge | Java |
-
----
+| 🎨 **[folia](https://github.com/braniik/folia)** | A high-contrast Neovim colorscheme with every color at full saturation, made for my config [branivim](https://github.com/braniik/nvim) | Lua |
 
 ### 🧰 Stack
 
@@ -41,8 +35,6 @@ I study Information and Network Technologies at SPŠE Karola Adlera in Bratislav
   <img src="https://img.shields.io/badge/JetBrains_IDEs-000000?style=flat&logo=jetbrains&logoColor=white" />
   <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=flat&logo=arch-linux&logoColor=white" />
 </p>
-
----
  
 ### 🔧 What I'm up to
  
